@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Outfit;
+  src: url("./fonts/QGYvz_MVcBeNP4NJtEtq.woff2");
+}
+
+button:hover{
+  cursor: pointer;
+}
